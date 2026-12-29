@@ -1810,6 +1810,12 @@ static function pre_action_parse(&$atts) {
 	}
 	
 	foreach ($atts as $key =>$value) {
+		// A value pulled from an untrusted runtime source - the request, a
+		// cookie, or $_SERVER - must never be re-interpreted below as a
+		// shortcode via the x: or get: prefix: that would let a visitor's own
+		// data run as PHP (e.g. "x:aw2.get function.system .."). Those prefixes
+		// stay available to literal template/code text, which is their purpose.
+		$aw2_untrusted = is_string($value) && preg_match('/\{\s*(request2?|cookie|server_variables)\s*[.}]/', $value);
 		$pattern = '/{\s*\"/';
 		//This is to allow json to go through because json always starts with { and then a double quote
 		if (is_string($value) && preg_match($pattern, $value)!==1 && strpos($value, '{') !== false && strpos($value, '}') !== false) {
@@ -1837,9 +1843,9 @@ static function pre_action_parse(&$atts) {
 		if(is_string($atts[$key])){
 			$parts=explode(':',$atts[$key],2);
 			if(count($parts)===2){
-				if($parts[0]==='get')$atts[$key]=self::get($parts[1]);
+				if($parts[0]==='get' && !$aw2_untrusted)$atts[$key]=self::get($parts[1]);
 				if($parts[0]==='request2')$atts[$key]=\aw2\request2\get(['main'=>$parts[1]]);
-				if($parts[0]==='x')$atts[$key]=self::parse_single('[' . $parts[1] . ']');				
+				if($parts[0]==='x' && !$aw2_untrusted)$atts[$key]=self::parse_single('[' . $parts[1] . ']');				
 				if($parts[0]==='int')$atts[$key]=(int)$parts[1];
 				if($parts[0]==='num')$atts[$key]=(float)$parts[1];
 				if($parts[0]==='str')$atts[$key]=(string)$parts[1];
