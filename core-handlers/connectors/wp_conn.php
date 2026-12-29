@@ -1,12 +1,19 @@
 <?php
 namespace aw2\wp_conn;
 
-function get_results($sql,$connection,$config){
+/** Run a select. Put a ? in $sql for each value and pass the values in $values. */
+function get_results($sql,$connection,$config,$values=array()){
 	//php8OK
 	$conn=code_conn($connection,$config);
-	$obj = $conn->query($sql);
+	$obj = $conn->query($sql,array_map('strval',$values));
 	
 	$results = $obj->fetchAll("assoc");
+
+	// Bound queries return integer columns as int, plain ones as string. Keep string.
+	foreach($results as &$row){
+		if(isset($row['ID']))$row['ID']=(string)$row['ID'];
+	}
+	unset($row);
 	return $results;
 }
 
@@ -105,11 +112,9 @@ function get($atts,$content=null,$shortcode=null){
 	}
 
 	if(!$return_value){
-		//$sql="select post_content,post_type,ID,post_name,post_title from wp_posts where post_type='" . $post_type . "' and post_name='" . $module . "'";
+		$sql="select post_content,post_type,ID,post_name,post_title from ".$posts_table." where post_type=? and post_name=?";
 		
-		$sql="select post_content,post_type,ID,post_name,post_title from ".$posts_table." where post_type='" . $post_type . "' and post_name='" . $module . "'";
-		
-		$results =\aw2\wp_conn\get_results($sql,$connection,$config);				
+		$results =\aw2\wp_conn\get_results($sql,$connection,$config,[$post_type,$module]);				
 
 		if(count($results)!==1)
 			$return_value=array();
@@ -207,14 +212,14 @@ function meta($atts,$content=null,$shortcode=null){
 	
 		$sql="
 		with q0 as(
-		   select ID from ".$post_table." where post_name='".$module."' and post_type='".$post_type."'
+		   select ID from ".$post_table." where post_name=? and post_type=?
 		),
 		q1 as (
 		   select post_id,meta_key,meta_value from ".$post_meta_table." join q0 on post_id=q0.ID
 		)
-		select *from q1;
+		select *from q1
 		";
-		$results =\aw2\wp_conn\get_results($sql,$connection,$config);				
+		$results =\aw2\wp_conn\get_results($sql,$connection,$config,[$module,$post_type]);				
 
 		$metas=array();		
 		foreach ($results as $result) {
@@ -314,8 +319,8 @@ function get($atts,$content=null,$shortcode=null){
 			
 		}
 		
-		$sql="select post_content,post_type,ID,post_name,post_title from ".$post_table." where post_status='publish' and post_type='" . $post_type . "'";
-		$results =\aw2\wp_conn\get_results($sql,$connection,$config);				
+		$sql="select post_content,post_type,ID,post_name,post_title from ".$post_table." where post_status='publish' and post_type=?";
+		$results =\aw2\wp_conn\get_results($sql,$connection,$config,[$post_type]);				
 
 		if($set_env_cache){
 			$ttl = isset($config['cache_expiry'])?$config['cache_expiry']:'600';
@@ -380,8 +385,8 @@ function _list($atts,$content=null,$shortcode=null){
 			
 		}
 		
-		$sql="select post_type,ID,post_name,post_title from ".$post_table." where post_status='publish' and post_type='" . $post_type . "'";
-		$results =\aw2\wp_conn\get_results($sql,$connection,$config);				
+		$sql="select post_type,ID,post_name,post_title from ".$post_table." where post_status='publish' and post_type=?";
+		$results =\aw2\wp_conn\get_results($sql,$connection,$config,[$post_type]);				
 		
 		if($set_env_cache){
 			$ttl = isset($config['cache_expiry'])?$config['cache_expiry']:'600';

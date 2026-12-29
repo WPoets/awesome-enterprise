@@ -119,10 +119,24 @@ class controllers{
 		
 	}
 	
+	/** Answer 404 unless the requested module is published. */
+	static function require_module($content_type){
+		$app=&aw2_library::get_array_ref('app');
+		if(self::$module!=='' && aw2_library::module_exists_in_collection($app['active']['collection'],self::$module))return;
+
+		http_response_code(404);
+		header("Content-type: " . $content_type);
+		self::set_cache_header('no');
+		echo '/* Module not found */';
+		aw2_library::cleanup();
+		exit();
+	}
+
 	static function controller_css($o){
-		self::$module=array_shift($o->pieces);
+		self::$module=(string)array_shift($o->pieces);
 		$app=&aw2_library::get_array_ref('app');
 		self::module_parts();
+		self::require_module('text/css');
 		self::set_qs($o);
 		$app['active']['module'] = self::$module;
 		$app['active']['template'] = self::$template;
@@ -141,10 +155,11 @@ class controllers{
 	}	
 	
 	static function controller_js($o){	
-		self::$module=array_shift($o->pieces);
+		self::$module=(string)array_shift($o->pieces);
 
 		$app=&aw2_library::get_array_ref('app');
 		self::module_parts();
+		self::require_module('application/javascript');
 		self::set_qs($o);
 		$app['active']['module'] = self::$module;
 		$app['active']['template'] = self::$template;
