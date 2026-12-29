@@ -30,6 +30,11 @@ If you don't find your issue already listed, do [create an issue](https://github
 ### Changelog 
 
 
+##### 3.6.5
+
+* Security: Request, cookie and server values passed to a shortcode attribute are no longer run through the x: and get: prefixes. Updating is recommended for all sites
+* Added: php.attachment_url_to_postid accepts a URL or a media array/object, which avoids a TypeError on PHP 8
+
 ##### 3.6.4
 
 * Security: Email and SMS logging now binds its values (communication-handler 1.1.3). Updating is recommended for all sites
