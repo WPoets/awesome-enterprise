@@ -30,6 +30,13 @@ If you don't find your issue already listed, do [create an issue](https://github
 ### Changelog 
 
 
+##### 3.6.4
+
+* Security: Email and SMS logging now binds its values (communication-handler 1.1.3). Updating is recommended for all sites
+* Security: Updated Guzzle, PhpSpreadsheet, TCPDF and other dependencies with known advisories
+* Fixed: elastic_email.send stopped with an error, and its log now binds its values
+* Changed: PDFs are generated with TCPDF 7. Table headings are bold and centered, and columns fit their content, so check your PDF layouts. The aealarabiya and aefurat fonts are no longer available, use dejavusans or freeserif
+
 ##### 3.6.3
 
 * Security: Hardened database lookups. Updating is recommended for all sites
