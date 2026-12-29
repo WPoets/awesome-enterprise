@@ -50,3 +50,45 @@ function _die($atts,$content='No Message',$shortcode = array()){
 	
 	die($msg . $content);
 }
+
+\aw2_library::add_service('php.attachment_url_to_postid','Resolve attachment ID from a URL string or DGB media array/object',['namespace'=>__NAMESPACE__]);
+
+/**
+ * Resolve an attachment post ID from a URL string or normalized DGB media object/array.
+ *
+ * Prevents PHP 8+ TypeError in WordPress attachment_url_to_postid() -> parse_url()
+ * when legacy block templates pass an image attribute normalized to ['id' => ..., 'url' => ...].
+ */
+function attachment_url_to_postid($atts,$content=null,$shortcode = array()){
+	if(\aw2_library::pre_actions('all',$atts,$content)==false)return;
+
+	$input = null;
+	if(array_key_exists('p1', $atts)){
+		$input = $atts['p1'];
+		unset($atts['p1']);
+	} elseif(array_key_exists('main', $atts)){
+		$input = $atts['main'];
+		unset($atts['main']);
+	}
+
+	$return_value = 0;
+
+	if(is_array($input)){
+		if(!empty($input['id']) && is_numeric($input['id'])){
+			$return_value = (int) $input['id'];
+		} elseif(!empty($input['url']) && is_string($input['url']) && function_exists('attachment_url_to_postid')){
+			$return_value = \attachment_url_to_postid($input['url']);
+		}
+	} elseif(is_object($input)){
+		if(!empty($input->id) && is_numeric($input->id)){
+			$return_value = (int) $input->id;
+		} elseif(!empty($input->url) && is_string($input->url) && function_exists('attachment_url_to_postid')){
+			$return_value = \attachment_url_to_postid($input->url);
+		}
+	} elseif((is_string($input) || is_int($input) || is_float($input)) && (string) $input !== '' && function_exists('attachment_url_to_postid')){
+		$return_value = \attachment_url_to_postid((string) $input);
+	}
+
+	$return_value = \aw2_library::post_actions('all', $return_value, $atts);
+	return $return_value;
+}

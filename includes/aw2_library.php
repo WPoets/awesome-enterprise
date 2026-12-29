@@ -88,6 +88,11 @@ static function esc_sql($value){
 	return self::$mysqli->real_escape_string($value);
 }
 
+// Text for inside a /* */ comment in a query. Without * the text cannot end the comment.
+static function sql_comment_text($value){
+	return is_scalar($value) ? str_replace('*','',(string)$value) : '';
+}
+
 static function sc_exec_setup_pos(){
 	$sc_exec=&self::get_array_ref('@sc_exec');
 	$temp=$sc_exec;	
@@ -101,7 +106,7 @@ static function sc_exec_restore($restore){
 }
 
 
-// Put a ? in $sql for each value and pass the values in $values.
+// Pass request data in $values (one ? per value in $sql), never inside $sql.
 static function get_results($sql,$values=array()){
 	//php8OK
 	

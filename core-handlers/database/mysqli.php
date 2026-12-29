@@ -35,16 +35,15 @@ namespace aw2\mysqli;
 
 
 function add_comment_to_sql($sql){
-	$comment=' app:' .\aw2_library::get('app.slug')
-	. 	' module:' .\aw2_library::get('module.slug')
-	. 	' post_type:' .\aw2_library::get('module.collection.post_type')
-	. 	' template:' .\aw2_library::get('template.name')
-	. 	' service_id:' .\aw2_library::get('module.collection.service_id')
-	. 	' connection:' .\aw2_library::get('module.collection.connection')
-	. 	' user:' .\aw2_library::get('app.user.email');
-	
-	// Keep the values plain text.
-	$comment='/* ' . str_replace('*','',$comment) . ' */';
+	$comment='/* ' 
+	. 	' app:' .\aw2_library::sql_comment_text(\aw2_library::get('app.slug'))
+	. 	' module:' .\aw2_library::sql_comment_text(\aw2_library::get('module.slug'))
+	. 	' post_type:' .\aw2_library::sql_comment_text(\aw2_library::get('module.collection.post_type'))
+	. 	' template:' .\aw2_library::sql_comment_text(\aw2_library::get('template.name'))
+	. 	' service_id:' .\aw2_library::sql_comment_text(\aw2_library::get('module.collection.service_id'))
+	. 	' connection:' .\aw2_library::sql_comment_text(\aw2_library::get('module.collection.connection'))
+	. 	' user:' .\aw2_library::sql_comment_text(\aw2_library::get('app.user.email'))
+	. '*/' ;
 	
 	return 	$comment . $sql . $comment;
 	
