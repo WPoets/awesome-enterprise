@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "47adb0208a3baeac4e9aa7916ee2ed32",
+    "content-hash": "36de4e0d97e0b56dc4be484df945c26d",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -58,7 +58,8 @@
                 "issues": "https://github.com/awslabs/aws-crt-php/issues",
                 "source": "https://github.com/awslabs/aws-crt-php/tree/v1.2.7"
             },
-            "time": "2024-10-18T22:15:13+00:00"
+            "time": "2024-10-18T22:15:13+00:00",
+            "published-time": "2024-10-23T18:30:53+00:00"
         },
         {
             "name": "aws/aws-sdk-php",
@@ -155,7 +156,8 @@
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
                 "source": "https://github.com/aws/aws-sdk-php/tree/3.387.1"
             },
-            "time": "2026-07-01T18:10:42+00:00"
+            "time": "2026-07-01T18:10:42+00:00",
+            "published-time": "2026-07-01T18:20:13+00:00"
         },
         {
             "name": "clue/buzz-react",
@@ -234,39 +236,37 @@
         },
         {
             "name": "composer/installers",
-            "version": "v1.12.0",
+            "version": "v2.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/composer/installers.git",
-                "reference": "d20a64ed3c94748397ff5973488761b22f6d3f19"
+                "reference": "d4ed731e9e1a7c13de31273d536a718f3dffcb16"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/composer/installers/zipball/d20a64ed3c94748397ff5973488761b22f6d3f19",
-                "reference": "d20a64ed3c94748397ff5973488761b22f6d3f19",
+                "url": "https://api.github.com/repos/composer/installers/zipball/d4ed731e9e1a7c13de31273d536a718f3dffcb16",
+                "reference": "d4ed731e9e1a7c13de31273d536a718f3dffcb16",
                 "shasum": ""
             },
             "require": {
-                "composer-plugin-api": "^1.0 || ^2.0"
-            },
-            "replace": {
-                "roundcube/plugin-installer": "*",
-                "shama/baton": "*"
+                "composer-plugin-api": "^1.0 || ^2.0",
+                "php": "^7.2 || ^8.0"
             },
             "require-dev": {
-                "composer/composer": "1.6.* || ^2.0",
-                "composer/semver": "^1 || ^3",
-                "phpstan/phpstan": "^0.12.55",
-                "phpstan/phpstan-phpunit": "^0.12.16",
-                "symfony/phpunit-bridge": "^4.2 || ^5",
-                "symfony/process": "^2.3"
+                "composer/composer": "^1.10.27 || ^2.7.8",
+                "composer/semver": "^1.7.2 || ^3.4.2",
+                "phpstan/phpstan": "^1.11.11",
+                "phpstan/phpstan-phpunit": "^1.4",
+                "phpunit/phpunit": "^8.5.39 || ^9.6.20",
+                "symfony/process": "^5 || ^6 || ^7.1.3"
             },
             "type": "composer-plugin",
             "extra": {
                 "class": "Composer\\Installers\\Plugin",
                 "branch-alias": {
-                    "dev-main": "1.x-dev"
-                }
+                    "dev-main": "2.x-dev"
+                },
+                "plugin-modifies-install-path": true
             },
             "autoload": {
                 "psr-4": {
@@ -285,9 +285,7 @@
                 }
             ],
             "description": "A multi-framework Composer library installer",
-            "homepage": "https://composer.github.io/installers/",
             "keywords": [
-                "Craft",
                 "Dolibarr",
                 "Eliasis",
                 "Hurad",
@@ -308,7 +306,6 @@
                 "Whmcs",
                 "WolfCMS",
                 "agl",
-                "aimeos",
                 "annotatecms",
                 "attogram",
                 "bitrix",
@@ -317,6 +314,7 @@
                 "cockpit",
                 "codeigniter",
                 "concrete5",
+                "concreteCMS",
                 "croogo",
                 "dokuwiki",
                 "drupal",
@@ -327,7 +325,6 @@
                 "grav",
                 "installer",
                 "itop",
-                "joomla",
                 "known",
                 "kohana",
                 "laravel",
@@ -336,6 +333,7 @@
                 "magento",
                 "majima",
                 "mako",
+                "matomo",
                 "mediawiki",
                 "miaoxing",
                 "modulework",
@@ -355,9 +353,7 @@
                 "silverstripe",
                 "sydes",
                 "sylius",
-                "symfony",
                 "tastyigniter",
-                "typo3",
                 "wordpress",
                 "yawik",
                 "zend",
@@ -365,7 +361,7 @@
             ],
             "support": {
                 "issues": "https://github.com/composer/installers/issues",
-                "source": "https://github.com/composer/installers/tree/v1.12.0"
+                "source": "https://github.com/composer/installers/tree/v2.4.0"
             },
             "funding": [
                 {
@@ -375,13 +371,10 @@
                 {
                     "url": "https://github.com/composer",
                     "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/composer/composer",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2021-09-13T08:19:44+00:00"
+            "time": "2026-12-14T08:57:49+00:00",
+            "published-time": "2026-12-14T08:58:49+00:00"
         },
         {
             "name": "composer/pcre",
@@ -457,7 +450,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-06-07T11:47:49+00:00"
+            "time": "2026-06-07T11:47:49+00:00",
+            "published-time": "2026-06-11T12:12:37+00:00"
         },
         {
             "name": "evenement/evenement",
@@ -565,7 +559,8 @@
                 "issues": "https://github.com/ezyang/htmlpurifier/issues",
                 "source": "https://github.com/ezyang/htmlpurifier/tree/v4.19.0"
             },
-            "time": "2025-10-17T16:34:55+00:00"
+            "time": "2025-10-17T16:34:55+00:00",
+            "published-time": "2025-10-17T16:34:59+00:00"
         },
         {
             "name": "firebase/php-jwt",
@@ -628,7 +623,8 @@
                 "issues": "https://github.com/googleapis/php-jwt/issues",
                 "source": "https://github.com/googleapis/php-jwt/tree/v7.0.0"
             },
-            "time": "2025-12-15T19:26:43+00:00"
+            "time": "2025-12-15T19:26:43+00:00",
+            "published-time": "2025-12-15T19:27:00+00:00"
         },
         {
             "name": "google/apiclient",
@@ -699,7 +695,8 @@
                 "issues": "https://github.com/googleapis/google-api-php-client/issues",
                 "source": "https://github.com/googleapis/google-api-php-client/tree/v2.19.4"
             },
-            "time": "2026-06-29T08:12:37+00:00"
+            "time": "2026-06-29T08:12:37+00:00",
+            "published-time": "2026-06-29T08:12:51+00:00"
         },
         {
             "name": "google/apiclient-services",
@@ -743,7 +740,8 @@
                 "issues": "https://github.com/googleapis/google-api-php-client-services/issues",
                 "source": "https://github.com/googleapis/google-api-php-client-services/tree/v0.448.0"
             },
-            "time": "2026-06-28T01:44:38+00:00"
+            "time": "2026-06-28T01:44:38+00:00",
+            "published-time": "2026-06-29T02:04:21+00:00"
         },
         {
             "name": "google/auth",
@@ -805,26 +803,27 @@
                 "issues": "https://github.com/googleapis/google-auth-library-php/issues",
                 "source": "https://github.com/googleapis/google-auth-library-php/tree/v1.52.0"
             },
-            "time": "2026-06-23T16:43:15+00:00"
+            "time": "2026-06-23T16:43:15+00:00",
+            "published-time": "2026-06-23T16:43:36+00:00"
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.13.1",
+            "version": "7.19.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "55901a76dfd2006a0cc012b9e3c5b487f796478d"
+                "reference": "aa93127dc199759e92aaba876cea19f9d1631fd7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/55901a76dfd2006a0cc012b9e3c5b487f796478d",
-                "reference": "55901a76dfd2006a0cc012b9e3c5b487f796478d",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/aa93127dc199759e92aaba876cea19f9d1631fd7",
+                "reference": "aa93127dc199759e92aaba876cea19f9d1631fd7",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
-                "guzzlehttp/promises": "^2.5",
-                "guzzlehttp/psr7": "^2.12.3",
+                "guzzlehttp/promises": "^2.6.5",
+                "guzzlehttp/psr7": "^2.13.9",
                 "php": "^7.2.5 || ^8.0",
                 "psr/http-client": "^1.0",
                 "symfony/deprecation-contracts": "^2.5 || ^3.0",
@@ -836,8 +835,8 @@
             "require-dev": {
                 "bamarni/composer-bin-plugin": "^1.8.2",
                 "ext-curl": "*",
-                "guzzle/client-integration-tests": "3.0.2",
-                "guzzlehttp/test-server": "^0.6",
+                "guzzle/client-integration-tests": "3.0.3",
+                "guzzlehttp/test-server": "^0.8",
                 "php-http/message-factory": "^1.1",
                 "phpunit/phpunit": "^8.5.52 || ^9.6.34",
                 "psr/log": "^1.1 || ^2.0 || ^3.0"
@@ -917,7 +916,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.13.1"
+                "source": "https://github.com/guzzle/guzzle/tree/7.19.2"
             },
             "funding": [
                 {
@@ -933,20 +932,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-06-29T20:14:18+00:00"
+            "time": "2026-12-26T16:10:38+00:00",
+            "published-time": "2026-12-26T16:11:24+00:00"
         },
         {
             "name": "guzzlehttp/promises",
-            "version": "2.5.0",
+            "version": "2.6.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/promises.git",
-                "reference": "4360e982f87f5f258bf872d094647791db2f4c8e"
+                "reference": "293a170c8f93052adda4a6b96d56f50e434fa36e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/promises/zipball/4360e982f87f5f258bf872d094647791db2f4c8e",
-                "reference": "4360e982f87f5f258bf872d094647791db2f4c8e",
+                "url": "https://api.github.com/repos/guzzle/promises/zipball/293a170c8f93052adda4a6b96d56f50e434fa36e",
+                "reference": "293a170c8f93052adda4a6b96d56f50e434fa36e",
                 "shasum": ""
             },
             "require": {
@@ -1001,7 +1001,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/promises/issues",
-                "source": "https://github.com/guzzle/promises/tree/2.5.0"
+                "source": "https://github.com/guzzle/promises/tree/2.6.5"
             },
             "funding": [
                 {
@@ -1017,20 +1017,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-06-02T12:23:43+00:00"
+            "time": "2026-12-26T16:04:05+00:00",
+            "published-time": "2026-12-26T16:04:31+00:00"
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "2.12.3",
+            "version": "2.13.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "7ec62dc3f44aa218487dbed81a9bf9bc647be55d"
+                "reference": "028e99fa327daac5d032c42c70d2f2c3eee69886"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/7ec62dc3f44aa218487dbed81a9bf9bc647be55d",
-                "reference": "7ec62dc3f44aa218487dbed81a9bf9bc647be55d",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/028e99fa327daac5d032c42c70d2f2c3eee69886",
+                "reference": "028e99fa327daac5d032c42c70d2f2c3eee69886",
                 "shasum": ""
             },
             "require": {
@@ -1120,7 +1121,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/2.12.3"
+                "source": "https://github.com/guzzle/psr7/tree/2.13.9"
             },
             "funding": [
                 {
@@ -1136,7 +1137,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-06-23T15:21:08+00:00"
+            "time": "2026-12-26T16:05:29+00:00",
+            "published-time": "2026-12-26T16:06:01+00:00"
         },
         {
             "name": "hashids/hashids",
@@ -1210,31 +1212,31 @@
         },
         {
             "name": "maennchen/zipstream-php",
-            "version": "3.2.2",
+            "version": "3.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/maennchen/ZipStream-PHP.git",
-                "reference": "77bebeb4c6c340bb3c11c843b2cffd8bbfde4d5e"
+                "reference": "aeadcf5c412332eb426c0f9b4485f6accba2a99f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/maennchen/ZipStream-PHP/zipball/77bebeb4c6c340bb3c11c843b2cffd8bbfde4d5e",
-                "reference": "77bebeb4c6c340bb3c11c843b2cffd8bbfde4d5e",
+                "url": "https://api.github.com/repos/maennchen/ZipStream-PHP/zipball/aeadcf5c412332eb426c0f9b4485f6accba2a99f",
+                "reference": "aeadcf5c412332eb426c0f9b4485f6accba2a99f",
                 "shasum": ""
             },
             "require": {
                 "ext-mbstring": "*",
                 "ext-zlib": "*",
-                "php-64bit": "^8.3"
+                "php-64bit": "^8.2"
             },
             "require-dev": {
                 "brianium/paratest": "^7.7",
                 "ext-zip": "*",
-                "friendsofphp/php-cs-fixer": "^3.86",
+                "friendsofphp/php-cs-fixer": "^3.16",
                 "guzzlehttp/guzzle": "^7.5",
                 "mikey179/vfsstream": "^1.6",
                 "php-coveralls/php-coveralls": "^2.5",
-                "phpunit/phpunit": "^12.0",
+                "phpunit/phpunit": "^11.0",
                 "vimeo/psalm": "^6.0"
             },
             "suggest": {
@@ -1276,7 +1278,7 @@
             ],
             "support": {
                 "issues": "https://github.com/maennchen/ZipStream-PHP/issues",
-                "source": "https://github.com/maennchen/ZipStream-PHP/tree/3.2.2"
+                "source": "https://github.com/maennchen/ZipStream-PHP/tree/3.1.2"
             },
             "funding": [
                 {
@@ -1284,7 +1286,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-04-11T18:38:28+00:00"
+            "time": "2025-01-27T12:07:53+00:00",
+            "published-time": "2025-01-27T12:09:57+00:00"
         },
         {
             "name": "markbaker/complex",
@@ -1335,7 +1338,8 @@
                 "issues": "https://github.com/MarkBaker/PHPComplex/issues",
                 "source": "https://github.com/MarkBaker/PHPComplex/tree/3.0.2"
             },
-            "time": "2022-12-06T16:21:08+00:00"
+            "time": "2022-12-06T16:21:08+00:00",
+            "published-time": "2022-12-06T16:27:52+00:00"
         },
         {
             "name": "markbaker/matrix",
@@ -1391,7 +1395,8 @@
                 "issues": "https://github.com/MarkBaker/PHPMatrix/issues",
                 "source": "https://github.com/MarkBaker/PHPMatrix/tree/3.0.1"
             },
-            "time": "2022-12-02T22:17:43+00:00"
+            "time": "2022-12-02T22:17:43+00:00",
+            "published-time": "2022-12-02T22:55:17+00:00"
         },
         {
             "name": "matthiasmullie/minify",
@@ -1681,39 +1686,35 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-01-02T08:56:05+00:00"
+            "time": "2026-01-02T08:56:05+00:00",
+            "published-time": "2026-01-02T08:56:22+00:00"
         },
         {
             "name": "mtdowling/jmespath.php",
-            "version": "2.9.1",
+            "version": "2.11.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/jmespath/jmespath.php.git",
-                "reference": "9c208ba27ae7d90853c288b3795d6702eb251d34"
+                "reference": "eba15fffa2c76e272a41428548a0166d3075c35a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/jmespath/jmespath.php/zipball/9c208ba27ae7d90853c288b3795d6702eb251d34",
-                "reference": "9c208ba27ae7d90853c288b3795d6702eb251d34",
+                "url": "https://api.github.com/repos/jmespath/jmespath.php/zipball/eba15fffa2c76e272a41428548a0166d3075c35a",
+                "reference": "eba15fffa2c76e272a41428548a0166d3075c35a",
                 "shasum": ""
             },
             "require": {
                 "php": "^7.2.5 || ^8.0",
-                "symfony/polyfill-mbstring": "^1.17"
+                "symfony/polyfill-mbstring": "^1.30"
             },
             "require-dev": {
                 "composer/xdebug-handler": "^3.0.3",
-                "phpunit/phpunit": "^8.5.52"
+                "phpunit/phpunit": "^8.5.57"
             },
             "bin": [
                 "bin/jp.php"
             ],
             "type": "library",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "2.9-dev"
-                }
-            },
             "autoload": {
                 "files": [
                     "src/JmesPath.php"
@@ -1745,9 +1746,10 @@
             ],
             "support": {
                 "issues": "https://github.com/jmespath/jmespath.php/issues",
-                "source": "https://github.com/jmespath/jmespath.php/tree/2.9.1"
+                "source": "https://github.com/jmespath/jmespath.php/tree/2.11.0"
             },
-            "time": "2026-06-11T10:43:56+00:00"
+            "time": "2026-11-29T17:35:02+00:00",
+            "published-time": "2026-11-29T17:35:27+00:00"
         },
         {
             "name": "oomphinc/composer-installers-extender",
@@ -1805,7 +1807,8 @@
                 "source": "https://github.com/oomphinc/composer-installers-extender/tree/2.0.1"
             },
             "abandoned": true,
-            "time": "2021-12-15T12:32:42+00:00"
+            "time": "2021-12-15T12:32:42+00:00",
+            "published-time": "2021-12-15T12:34:14+00:00"
         },
         {
             "name": "php-debugbar/php-debugbar",
@@ -1873,20 +1876,21 @@
                 "issues": "https://github.com/php-debugbar/php-debugbar/issues",
                 "source": "https://github.com/php-debugbar/php-debugbar/tree/v1.23.6"
             },
-            "time": "2025-02-13T12:22:36+00:00"
+            "time": "2025-02-13T12:22:36+00:00",
+            "published-time": "2025-02-13T12:23:56+00:00"
         },
         {
             "name": "phpoffice/phpspreadsheet",
-            "version": "5.8.0",
+            "version": "5.14.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/PHPOffice/PhpSpreadsheet.git",
-                "reference": "01964d92536edf1a3a874b9580a52824bebf6fbb"
+                "reference": "b1228021e744ac7c9815651642e6906ff4cf95cd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PHPOffice/PhpSpreadsheet/zipball/01964d92536edf1a3a874b9580a52824bebf6fbb",
-                "reference": "01964d92536edf1a3a874b9580a52824bebf6fbb",
+                "url": "https://api.github.com/repos/PHPOffice/PhpSpreadsheet/zipball/b1228021e744ac7c9815651642e6906ff4cf95cd",
+                "reference": "b1228021e744ac7c9815651642e6906ff4cf95cd",
                 "shasum": ""
             },
             "require": {
@@ -1908,27 +1912,32 @@
                 "maennchen/zipstream-php": "^2.1 || ^3.0",
                 "markbaker/complex": "^3.0",
                 "markbaker/matrix": "^3.0",
-                "php": "^8.1",
+                "php": "^8.2",
+                "phpoffice/wmf": "^0.2.1",
                 "psr/simple-cache": "^1.0 || ^2.0 || ^3.0"
             },
             "require-dev": {
+                "cyclonedx/cyclonedx-php-composer": "^6.2",
                 "dealerdirect/phpcodesniffer-composer-installer": "dev-main",
                 "dompdf/dompdf": "^2.0 || ^3.0",
                 "ext-intl": "*",
+                "ext-openssl": "*",
                 "friendsofphp/php-cs-fixer": "^3.2",
                 "mitoteam/jpgraph": "^10.5",
                 "mpdf/mpdf": "^8.1.1",
+                "phpbench/phpbench": "^1.7",
                 "phpcompatibility/php-compatibility": "^9.3",
                 "phpstan/phpstan": "^1.1 || ^2.0",
                 "phpstan/phpstan-deprecation-rules": "^1.0 || ^2.0",
                 "phpstan/phpstan-phpunit": "^1.0 || ^2.0",
-                "phpunit/phpunit": "^10.5",
+                "phpunit/phpunit": "^10.5 || ^11.0",
                 "squizlabs/php_codesniffer": "^3.7",
-                "tecnickcom/tcpdf": "^6.5"
+                "tecnickcom/tcpdf": "^6.8 || ^7.0"
             },
             "suggest": {
                 "dompdf/dompdf": "Option for rendering PDF with PDF Writer",
                 "ext-intl": "PHP Internationalization Functions, required for NumberFormat Wizard and StringHelper::setLocale()",
+                "ext-openssl": "Handline Agile-encrypted Xlsx spreadsheets",
                 "mitoteam/jpgraph": "Option for rendering charts, or including charts with PDF or HTML Writers",
                 "mpdf/mpdf": "Option for rendering PDF with PDF Writer",
                 "tecnickcom/tcpdf": "Option for rendering PDF with PDF Writer"
@@ -1980,9 +1989,63 @@
             ],
             "support": {
                 "issues": "https://github.com/PHPOffice/PhpSpreadsheet/issues",
-                "source": "https://github.com/PHPOffice/PhpSpreadsheet/tree/5.8.0"
+                "source": "https://github.com/PHPOffice/PhpSpreadsheet/tree/5.14.0"
             },
-            "time": "2026-06-07T03:51:10+00:00"
+            "time": "2026-12-27T10:31:30+00:00",
+            "published-time": "2026-12-27T10:42:18+00:00"
+        },
+        {
+            "name": "phpoffice/wmf",
+            "version": "0.2.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/PHPOffice/WMF.git",
+                "reference": "d1eafbab74509ee2adfcdda3888737cd8d349820"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/PHPOffice/WMF/zipball/d1eafbab74509ee2adfcdda3888737cd8d349820",
+                "reference": "d1eafbab74509ee2adfcdda3888737cd8d349820",
+                "shasum": ""
+            },
+            "require": {
+                "ext-gd": "*",
+                "php": "^7.1|^8.0"
+            },
+            "require-dev": {
+                "phpstan/phpstan": "^0.12.88 || ^1.0.0",
+                "phpunit/phpunit": "^7.0 || ^8.0 || ^9.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "PhpOffice\\WMF\\": "src/WMF/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Progi1984",
+                    "homepage": "https://lefevre.dev"
+                }
+            ],
+            "description": "WMF - Manipulate WMF Images",
+            "homepage": "https://phpoffice.github.io/WMF/",
+            "keywords": [
+                "emf",
+                "image",
+                "php",
+                "wmf"
+            ],
+            "support": {
+                "issues": "https://github.com/PHPOffice/WMF/issues",
+                "source": "https://github.com/PHPOffice/WMF/tree/0.2.1"
+            },
+            "time": "2026-10-08T19:34:28+00:00",
+            "published-time": "2026-10-08T19:36:12+00:00"
         },
         {
             "name": "psr/cache",
@@ -2031,7 +2094,8 @@
             "support": {
                 "source": "https://github.com/php-fig/cache/tree/3.0.0"
             },
-            "time": "2021-02-03T23:26:27+00:00"
+            "time": "2021-02-03T23:26:27+00:00",
+            "published-time": "2021-02-03T23:27:34+00:00"
         },
         {
             "name": "psr/http-client",
@@ -2083,7 +2147,8 @@
             "support": {
                 "source": "https://github.com/php-fig/http-client"
             },
-            "time": "2023-09-23T14:17:50+00:00"
+            "time": "2023-09-23T14:17:50+00:00",
+            "published-time": "2023-09-23T14:18:12+00:00"
         },
         {
             "name": "psr/http-factory",
@@ -2138,7 +2203,8 @@
             "support": {
                 "source": "https://github.com/php-fig/http-factory"
             },
-            "time": "2024-04-15T12:06:14+00:00"
+            "time": "2024-04-15T12:06:14+00:00",
+            "published-time": "2024-05-10T07:32:19+00:00"
         },
         {
             "name": "psr/http-message",
@@ -2191,7 +2257,8 @@
             "support": {
                 "source": "https://github.com/php-fig/http-message/tree/1.1"
             },
-            "time": "2023-04-04T09:50:52+00:00"
+            "time": "2023-04-04T09:50:52+00:00",
+            "published-time": "2023-04-04T09:52:19+00:00"
         },
         {
             "name": "psr/log",
@@ -2241,7 +2308,8 @@
             "support": {
                 "source": "https://github.com/php-fig/log/tree/3.0.2"
             },
-            "time": "2024-09-11T13:17:53+00:00"
+            "time": "2024-09-11T13:17:53+00:00",
+            "published-time": "2024-09-11T13:21:14+00:00"
         },
         {
             "name": "psr/simple-cache",
@@ -2292,7 +2360,8 @@
             "support": {
                 "source": "https://github.com/php-fig/simple-cache/tree/3.0.0"
             },
-            "time": "2021-10-29T13:26:27+00:00"
+            "time": "2021-10-29T13:26:27+00:00",
+            "published-time": "2021-10-29T13:27:19+00:00"
         },
         {
             "name": "ralouphie/getallheaders",
@@ -2336,7 +2405,8 @@
                 "issues": "https://github.com/ralouphie/getallheaders/issues",
                 "source": "https://github.com/ralouphie/getallheaders/tree/develop"
             },
-            "time": "2019-03-08T08:55:37+00:00"
+            "time": "2019-03-08T08:55:37+00:00",
+            "published-time": "2019-03-08T09:01:32+00:00"
         },
         {
             "name": "react/cache",
@@ -3048,7 +3118,8 @@
                 "issues": "https://github.com/sendgrid/php-http-client/issues",
                 "source": "https://github.com/sendgrid/php-http-client/tree/4.1.3"
             },
-            "time": "2025-04-11T10:34:13+00:00"
+            "time": "2025-04-11T10:34:13+00:00",
+            "published-time": "2025-04-11T10:34:21+00:00"
         },
         {
             "name": "sendgrid/sendgrid",
@@ -3115,7 +3186,8 @@
                 "issues": "https://github.com/sendgrid/sendgrid-php/issues",
                 "source": "https://github.com/sendgrid/sendgrid-php/tree/8.1.11"
             },
-            "time": "2025-02-22T09:34:11+00:00"
+            "time": "2025-02-22T09:34:11+00:00",
+            "published-time": "2025-02-22T09:34:20+00:00"
         },
         {
             "name": "starkbank/ecdsa",
@@ -3165,7 +3237,8 @@
                 "issues": "https://github.com/starkbank/ecdsa-php/issues",
                 "source": "https://github.com/starkbank/ecdsa-php/tree/v2.2.1"
             },
-            "time": "2026-05-05T21:56:28+00:00"
+            "time": "2026-05-05T21:56:28+00:00",
+            "published-time": "2026-05-05T22:07:24+00:00"
         },
         {
             "name": "symfony/deprecation-contracts",
@@ -3236,20 +3309,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-06-05T06:23:12+00:00"
+            "time": "2026-06-05T06:23:12+00:00",
+            "published-time": "2026-06-27T21:46:34+00:00"
         },
         {
             "name": "symfony/filesystem",
-            "version": "v7.4.11",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/filesystem.git",
-                "reference": "d721ea61b4a5fba8c5b6e7c1feda19efea144b50"
+                "reference": "f9a55e92503cecd7d269ad172f504843ea3e754c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/filesystem/zipball/d721ea61b4a5fba8c5b6e7c1feda19efea144b50",
-                "reference": "d721ea61b4a5fba8c5b6e7c1feda19efea144b50",
+                "url": "https://api.github.com/repos/symfony/filesystem/zipball/f9a55e92503cecd7d269ad172f504843ea3e754c",
+                "reference": "f9a55e92503cecd7d269ad172f504843ea3e754c",
                 "shasum": ""
             },
             "require": {
@@ -3286,7 +3360,7 @@
             "description": "Provides basic utilities for the filesystem",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/filesystem/tree/v7.4.11"
+                "source": "https://github.com/symfony/filesystem/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -3306,7 +3380,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-05-11T16:38:44+00:00"
+            "time": "2026-12-15T12:29:56+00:00",
+            "published-time": "2026-12-16T08:29:27+00:00"
         },
         {
             "name": "symfony/polyfill-ctype",
@@ -3389,7 +3464,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-04-10T16:19:22+00:00"
+            "time": "2026-04-10T16:19:22+00:00",
+            "published-time": "2026-04-26T14:44:50+00:00"
         },
         {
             "name": "symfony/polyfill-mbstring",
@@ -3474,7 +3550,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-05-27T06:59:30+00:00"
+            "time": "2026-05-27T06:59:30+00:00",
+            "published-time": "2026-06-09T06:07:20+00:00"
         },
         {
             "name": "symfony/polyfill-php80",
@@ -3558,7 +3635,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-04-10T16:19:22+00:00"
+            "time": "2026-04-10T16:19:22+00:00",
+            "published-time": "2026-04-26T14:44:45+00:00"
         },
         {
             "name": "symfony/var-dumper",
@@ -3645,49 +3723,1074 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-06-08T20:24:16+00:00"
+            "time": "2026-06-08T20:24:16+00:00",
+            "published-time": "2026-06-27T09:16:09+00:00"
         },
         {
-            "name": "tecnickcom/tcpdf",
-            "version": "6.11.3",
+            "name": "tecnickcom/tc-lib-barcode",
+            "version": "2.17.11",
             "source": {
                 "type": "git",
-                "url": "https://github.com/tecnickcom/TCPDF.git",
-                "reference": "b18f6119161019916c5bb07cb8da5205ae5c1b63"
+                "url": "https://github.com/tecnickcom/tc-lib-barcode.git",
+                "reference": "77cc977be81fa17ba5946a362a389279bce0dd34"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tecnickcom/TCPDF/zipball/b18f6119161019916c5bb07cb8da5205ae5c1b63",
-                "reference": "b18f6119161019916c5bb07cb8da5205ae5c1b63",
+                "url": "https://api.github.com/repos/tecnickcom/tc-lib-barcode/zipball/77cc977be81fa17ba5946a362a389279bce0dd34",
+                "reference": "77cc977be81fa17ba5946a362a389279bce0dd34",
+                "shasum": ""
+            },
+            "require": {
+                "ext-ctype": "*",
+                "ext-pcre": "*",
+                "php": "^8.2",
+                "tecnickcom/tc-lib-color": "~3.2.5"
+            },
+            "require-dev": {
+                "carthage-software/mago": "1.67.0",
+                "ext-gd": "*",
+                "pdepend/pdepend": "~3.1.0",
+                "phpunit/phpunit": "~11.5.58 || ~12.5.50 || ~13.5.4"
+            },
+            "suggest": {
+                "ext-bcmath": "Speeds up the arbitrary precision arithmetic used by the IMB and PDF417 barcode types (a pure-PHP implementation is used when missing)",
+                "ext-gd": "Required by getGd(), and by getPngData() and getPng() when Imagick is not used",
+                "ext-imagick": "Alternative PNG renderer used by getPngData() when the extension is loaded"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Com\\Tecnick\\Barcode\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Nicola Asuni",
+                    "email": "info@tecnick.com",
+                    "role": "lead"
+                }
+            ],
+            "description": "PHP library to generate 73 types of linear, 2D and postal barcodes as SVG, PNG, HTML or GD images",
+            "homepage": "https://tcpdf.org",
+            "keywords": [
+                "2D Barcode",
+                "AZTEC Rune",
+                "CODABAR",
+                "CODE 11",
+                "CODE 128",
+                "CODE 16K",
+                "CODE 32",
+                "CODE 39",
+                "CODE 49",
+                "CODE 93",
+                "DMRE",
+                "Deutsche Post",
+                "EAN 13",
+                "EAN 2",
+                "EAN 5",
+                "EAN 8",
+                "ECC200",
+                "GB T 21049",
+                "GS1 DataBar",
+                "GS1-14",
+                "HIBC",
+                "Han Xin Code",
+                "IATA 2 of 5",
+                "ISO IEC 15438",
+                "ISO IEC 16022",
+                "ISO IEC 18004",
+                "ISO IEC 20830",
+                "ISO IEC 21471",
+                "ISO IEC 24724",
+                "ISO IEC 24778",
+                "ITF-14",
+                "Intelligent Mail Barcode",
+                "Interleaved 2 of 5",
+                "Japan Post",
+                "KIX",
+                "LOGMARS",
+                "Linear barcode",
+                "MSI",
+                "Mailmark",
+                "Matrix 2 of 5",
+                "Micro QR Code",
+                "Onecode",
+                "PHARMACODE",
+                "PHARMACODE TWO-TRACKS",
+                "POSTNET",
+                "PZN",
+                "Plessey",
+                "RMS4CC",
+                "SSCC-18",
+                "Standard 2 of 5",
+                "Telepen",
+                "UPC-A",
+                "UPC-E",
+                "australia post",
+                "aztec",
+                "barcode",
+                "datamatrix",
+                "gs1",
+                "gs1-128",
+                "identcode",
+                "leitcode",
+                "matrix barcode",
+                "pdf417",
+                "planet",
+                "png",
+                "postal barcode",
+                "qr-code",
+                "royal mail",
+                "stacked barcode",
+                "svg",
+                "tc-lib-barcode",
+                "upc"
+            ],
+            "support": {
+                "issues": "https://github.com/tecnickcom/tc-lib-barcode/issues",
+                "source": "https://github.com/tecnickcom/tc-lib-barcode"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/sponsors/tecnickcom",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-19T10:21:49+00:00",
+            "published-time": "2026-12-19T10:21:59+00:00"
+        },
+        {
+            "name": "tecnickcom/tc-lib-color",
+            "version": "3.2.5",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tecnickcom/tc-lib-color.git",
+                "reference": "d1ae0c30541ca461c400a96f1431f782da21b46b"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tecnickcom/tc-lib-color/zipball/d1ae0c30541ca461c400a96f1431f782da21b46b",
+                "reference": "d1ae0c30541ca461c400a96f1431f782da21b46b",
+                "shasum": ""
+            },
+            "require": {
+                "ext-pcre": "*",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "carthage-software/mago": "1.67.0",
+                "pdepend/pdepend": "~3.1.0",
+                "phpunit/phpunit": "~11.5.58 || ~12.5.50 || ~13.5.4"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Com\\Tecnick\\Color\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Nicola Asuni",
+                    "email": "info@tecnick.com",
+                    "role": "lead"
+                }
+            ],
+            "description": "PHP library to manipulate various color representations",
+            "homepage": "https://tcpdf.org",
+            "keywords": [
+                "cielab",
+                "cmyk",
+                "color",
+                "colors",
+                "colour",
+                "colours",
+                "css",
+                "gray",
+                "grayscale",
+                "hsl",
+                "hsla",
+                "javascript",
+                "lab",
+                "pdf",
+                "rgb",
+                "rgba",
+                "separation",
+                "spot",
+                "tc-lib-color",
+                "web"
+            ],
+            "support": {
+                "issues": "https://github.com/tecnickcom/tc-lib-color/issues",
+                "source": "https://github.com/tecnickcom/tc-lib-color"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/sponsors/tecnickcom",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-19T10:18:30+00:00",
+            "published-time": "2026-12-19T10:18:41+00:00"
+        },
+        {
+            "name": "tecnickcom/tc-lib-file",
+            "version": "3.9.18",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tecnickcom/tc-lib-file.git",
+                "reference": "3e72bd062994c899795d830b39e01849650cf9cd"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tecnickcom/tc-lib-file/zipball/3e72bd062994c899795d830b39e01849650cf9cd",
+                "reference": "3e72bd062994c899795d830b39e01849650cf9cd",
                 "shasum": ""
             },
             "require": {
                 "ext-curl": "*",
-                "php": ">=7.1.0"
+                "ext-pcre": "*",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "carthage-software/mago": "1.67.0",
+                "pdepend/pdepend": "~3.1.0",
+                "phpunit/phpunit": "~11.5.58 || ~12.5.50 || ~13.5.4"
+            },
+            "suggest": {
+                "ext-intl": "Enables Unicode NFC normalization when matching paths against the allowlist"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Com\\Tecnick\\File\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Nicola Asuni",
+                    "email": "info@tecnick.com",
+                    "role": "lead"
+                }
+            ],
+            "description": "PHP library for safe low-level file access: byte-level reads, path allowlisting, file caching and directory lookup",
+            "homepage": "https://tcpdf.org",
+            "keywords": [
+                "Double",
+                "bit",
+                "byte",
+                "file",
+                "long",
+                "read",
+                "short",
+                "tc-lib-file"
+            ],
+            "support": {
+                "issues": "https://github.com/tecnickcom/tc-lib-file/issues",
+                "source": "https://github.com/tecnickcom/tc-lib-file"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/sponsors/tecnickcom",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-19T10:18:49+00:00",
+            "published-time": "2026-12-19T10:18:59+00:00"
+        },
+        {
+            "name": "tecnickcom/tc-lib-pdf",
+            "version": "8.94.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tecnickcom/tc-lib-pdf.git",
+                "reference": "7ba6ee64923802a19512808fdb5f58bd6887f16a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tecnickcom/tc-lib-pdf/zipball/7ba6ee64923802a19512808fdb5f58bd6887f16a",
+                "reference": "7ba6ee64923802a19512808fdb5f58bd6887f16a",
+                "shasum": ""
+            },
+            "require": {
+                "ext-ctype": "*",
+                "ext-filter": "*",
+                "ext-hash": "*",
+                "ext-json": "*",
+                "ext-mbstring": "*",
+                "ext-openssl": "*",
+                "ext-pcre": "*",
+                "ext-xml": "*",
+                "ext-zlib": "*",
+                "php": "^8.2",
+                "tecnickcom/tc-lib-barcode": "~2.17.11",
+                "tecnickcom/tc-lib-color": "~3.2.5",
+                "tecnickcom/tc-lib-file": "~3.9.18",
+                "tecnickcom/tc-lib-pdf-encrypt": "~2.12.9",
+                "tecnickcom/tc-lib-pdf-font": "~4.14.0",
+                "tecnickcom/tc-lib-pdf-graph": "~2.20.2",
+                "tecnickcom/tc-lib-pdf-image": "~3.16.2",
+                "tecnickcom/tc-lib-pdf-page": "~4.20.2",
+                "tecnickcom/tc-lib-pdf-parser": "~3.16.15",
+                "tecnickcom/tc-lib-pdf-sign": "~2.0.18",
+                "tecnickcom/tc-lib-unicode": "~3.4.2",
+                "tecnickcom/tc-lib-unicode-data": "~3.1.10"
+            },
+            "require-dev": {
+                "carthage-software/mago": "1.67.0",
+                "ext-gd": "*",
+                "pdepend/pdepend": "~3.1.0",
+                "phpunit/phpunit": "~11.5.58 || ~12.5.50 || ~13.5.4"
+            },
+            "suggest": {
+                "ext-curl": "Required to contact a Timestamp Authority (RFC 3161) when timestamping signatures",
+                "ext-intl": "Enables Unicode NFC normalization of the PDF file name"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Com\\Tecnick\\Pdf\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Nicola Asuni",
+                    "email": "info@tecnick.com",
+                    "role": "lead"
+                }
+            ],
+            "description": "PHP PDF Library",
+            "homepage": "https://tcpdf.org",
+            "keywords": [
+                "PDFD32000-2008",
+                "TCPDF",
+                "document",
+                "pdf",
+                "tc-lib-pdf"
+            ],
+            "support": {
+                "issues": "https://github.com/tecnickcom/tc-lib-pdf/issues",
+                "source": "https://github.com/tecnickcom/tc-lib-pdf"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/sponsors/tecnickcom",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-22T11:33:21+00:00",
+            "published-time": "2026-12-22T11:36:50+00:00"
+        },
+        {
+            "name": "tecnickcom/tc-lib-pdf-encrypt",
+            "version": "2.12.9",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tecnickcom/tc-lib-pdf-encrypt.git",
+                "reference": "77e6120e65959217330d7b12fc1a3944cb1e203b"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tecnickcom/tc-lib-pdf-encrypt/zipball/77e6120e65959217330d7b12fc1a3944cb1e203b",
+                "reference": "77e6120e65959217330d7b12fc1a3944cb1e203b",
+                "shasum": ""
+            },
+            "require": {
+                "ext-ctype": "*",
+                "ext-hash": "*",
+                "ext-openssl": "*",
+                "ext-pcre": "*",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "carthage-software/mago": "1.67.0",
+                "pdepend/pdepend": "~3.1.0",
+                "phpunit/phpunit": "~11.5.58 || ~12.5.50 || ~13.5.4"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Com\\Tecnick\\Pdf\\Encrypt\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Nicola Asuni",
+                    "email": "info@tecnick.com",
+                    "role": "lead"
+                }
+            ],
+            "description": "PHP library to encrypt and decrypt PDF data",
+            "homepage": "https://tcpdf.org",
+            "keywords": [
+                "aes",
+                "encrypt",
+                "encryption",
+                "pdf",
+                "rc4",
+                "tc-lib-pdf-encrypt"
+            ],
+            "support": {
+                "issues": "https://github.com/tecnickcom/tc-lib-pdf-encrypt/issues",
+                "source": "https://github.com/tecnickcom/tc-lib-pdf-encrypt"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/sponsors/tecnickcom",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-19T10:19:08+00:00",
+            "published-time": "2026-12-19T10:19:19+00:00"
+        },
+        {
+            "name": "tecnickcom/tc-lib-pdf-filter",
+            "version": "2.11.17",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tecnickcom/tc-lib-pdf-filter.git",
+                "reference": "f3b808f68fb692c4ef3bc6a54b37d64c73fd6c87"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tecnickcom/tc-lib-pdf-filter/zipball/f3b808f68fb692c4ef3bc6a54b37d64c73fd6c87",
+                "reference": "f3b808f68fb692c4ef3bc6a54b37d64c73fd6c87",
+                "shasum": ""
+            },
+            "require": {
+                "ext-pcre": "*",
+                "ext-zlib": "*",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "carthage-software/mago": "1.67.0",
+                "pdepend/pdepend": "~3.1.0",
+                "phpunit/phpunit": "~11.5.58 || ~12.5.50 || ~13.5.4"
+            },
+            "suggest": {
+                "ext-imagick": "Required for the JPXDecode (JPEG 2000) and CCITTFaxDecode filters",
+                "jbig2dec": "CLI tool required for the JBIG2Decode filter"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Com\\Tecnick\\Pdf\\Filter\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Nicola Asuni",
+                    "email": "info@tecnick.com",
+                    "role": "lead"
+                }
+            ],
+            "description": "PHP library to decode PDF compression and encryption filters",
+            "homepage": "https://tcpdf.org",
+            "keywords": [
+                "compression",
+                "encryption",
+                "filter",
+                "pdf",
+                "tc-lib-pdf-filter"
+            ],
+            "support": {
+                "issues": "https://github.com/tecnickcom/tc-lib-pdf-filter/issues",
+                "source": "https://github.com/tecnickcom/tc-lib-pdf-filter"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/sponsors/tecnickcom",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-19T10:19:27+00:00",
+            "published-time": "2026-12-19T10:19:37+00:00"
+        },
+        {
+            "name": "tecnickcom/tc-lib-pdf-font",
+            "version": "4.14.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tecnickcom/tc-lib-pdf-font.git",
+                "reference": "17d72d4b22b7a85d7d390c6e6d3af8c00204cc68"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tecnickcom/tc-lib-pdf-font/zipball/17d72d4b22b7a85d7d390c6e6d3af8c00204cc68",
+                "reference": "17d72d4b22b7a85d7d390c6e6d3af8c00204cc68",
+                "shasum": ""
+            },
+            "require": {
+                "ext-hash": "*",
+                "ext-json": "*",
+                "ext-pcre": "*",
+                "ext-zlib": "*",
+                "php": "^8.2",
+                "tecnickcom/tc-lib-file": "~3.9.18",
+                "tecnickcom/tc-lib-pdf-encrypt": "~2.12.9",
+                "tecnickcom/tc-lib-unicode-data": "~3.1.10"
+            },
+            "require-dev": {
+                "carthage-software/mago": "1.67.0",
+                "pdepend/pdepend": "~3.1.0",
+                "phpunit/phpunit": "~11.5.58 || ~12.5.50 || ~13.5.4"
+            },
+            "suggest": {
+                "ext-iconv": "Decodes legacy Macintosh (MacRoman) TrueType name strings",
+                "ext-mbstring": "Decodes UTF-16BE and Windows-1252 TrueType name strings"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Com\\Tecnick\\Pdf\\Font\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Nicola Asuni",
+                    "email": "info@tecnick.com",
+                    "role": "lead"
+                }
+            ],
+            "description": "PHP library containing PDF font methods and utilities",
+            "homepage": "https://tcpdf.org",
+            "keywords": [
+                "PFB",
+                "afm",
+                "font",
+                "import",
+                "pdf",
+                "tc-lib-pdf-font",
+                "ttf"
+            ],
+            "support": {
+                "issues": "https://github.com/tecnickcom/tc-lib-pdf-font/issues",
+                "source": "https://github.com/tecnickcom/tc-lib-pdf-font"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/sponsors/tecnickcom",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-19T10:42:44+00:00",
+            "published-time": "2026-12-19T10:45:00+00:00"
+        },
+        {
+            "name": "tecnickcom/tc-lib-pdf-graph",
+            "version": "2.20.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tecnickcom/tc-lib-pdf-graph.git",
+                "reference": "9d86f691bfb7c14a667e9882a9e48276977098c5"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tecnickcom/tc-lib-pdf-graph/zipball/9d86f691bfb7c14a667e9882a9e48276977098c5",
+                "reference": "9d86f691bfb7c14a667e9882a9e48276977098c5",
+                "shasum": ""
+            },
+            "require": {
+                "ext-zlib": "*",
+                "php": "^8.2",
+                "tecnickcom/tc-lib-color": "~3.2.5",
+                "tecnickcom/tc-lib-pdf-encrypt": "~2.12.9"
+            },
+            "require-dev": {
+                "carthage-software/mago": "1.67.0",
+                "pdepend/pdepend": "~3.1.0",
+                "phpunit/phpunit": "~11.5.58 || ~12.5.50 || ~13.5.4"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Com\\Tecnick\\Pdf\\Graph\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Nicola Asuni",
+                    "email": "info@tecnick.com",
+                    "role": "lead"
+                }
+            ],
+            "description": "PHP library containing PDF graphic and geometric methods",
+            "homepage": "https://tcpdf.org",
+            "keywords": [
+                "geometry",
+                "graphic",
+                "pdf",
+                "tc-lib-pdf-graph",
+                "transformation"
+            ],
+            "support": {
+                "issues": "https://github.com/tecnickcom/tc-lib-pdf-graph/issues",
+                "source": "https://github.com/tecnickcom/tc-lib-pdf-graph"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/sponsors/tecnickcom",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-19T10:24:38+00:00",
+            "published-time": "2026-12-19T10:24:49+00:00"
+        },
+        {
+            "name": "tecnickcom/tc-lib-pdf-image",
+            "version": "3.16.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tecnickcom/tc-lib-pdf-image.git",
+                "reference": "721905f3a30abd2d8030712f76cd97a6e4cb1691"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tecnickcom/tc-lib-pdf-image/zipball/721905f3a30abd2d8030712f76cd97a6e4cb1691",
+                "reference": "721905f3a30abd2d8030712f76cd97a6e4cb1691",
+                "shasum": ""
+            },
+            "require": {
+                "ext-zlib": "*",
+                "php": "^8.2",
+                "tecnickcom/tc-lib-file": "~3.9.18",
+                "tecnickcom/tc-lib-pdf-encrypt": "~2.12.9"
+            },
+            "require-dev": {
+                "carthage-software/mago": "1.67.0",
+                "ext-gd": "*",
+                "pdepend/pdepend": "~3.1.0",
+                "phpunit/phpunit": "~11.5.58 || ~12.5.50 || ~13.5.4"
+            },
+            "suggest": {
+                "ext-gd": "Required to import the images that need a conversion: resizing, interlaced PNG images, and the formats other than JPEG and PNG; also splits the alpha channel",
+                "ext-imagick": "Splits the alpha channel when gd is not loaded"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Com\\Tecnick\\Pdf\\Image\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Nicola Asuni",
+                    "email": "info@tecnick.com",
+                    "role": "lead"
+                }
+            ],
+            "description": "PHP library containing PDF Image methods",
+            "homepage": "https://tcpdf.org",
+            "keywords": [
+                "image",
+                "jpeg",
+                "jpg",
+                "pdf",
+                "png",
+                "tc-lib-pdf-image"
+            ],
+            "support": {
+                "issues": "https://github.com/tecnickcom/tc-lib-pdf-image/issues",
+                "source": "https://github.com/tecnickcom/tc-lib-pdf-image"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/sponsors/tecnickcom",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-19T10:24:58+00:00",
+            "published-time": "2026-12-19T10:25:08+00:00"
+        },
+        {
+            "name": "tecnickcom/tc-lib-pdf-page",
+            "version": "4.20.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tecnickcom/tc-lib-pdf-page.git",
+                "reference": "d64fca53a877aaa4375ddc35a9786d221cf247b5"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tecnickcom/tc-lib-pdf-page/zipball/d64fca53a877aaa4375ddc35a9786d221cf247b5",
+                "reference": "d64fca53a877aaa4375ddc35a9786d221cf247b5",
+                "shasum": ""
+            },
+            "require": {
+                "ext-zlib": "*",
+                "php": "^8.2",
+                "tecnickcom/tc-lib-color": "~3.2.5",
+                "tecnickcom/tc-lib-pdf-encrypt": "~2.12.9"
+            },
+            "require-dev": {
+                "carthage-software/mago": "1.67.0",
+                "pdepend/pdepend": "~3.1.0",
+                "phpunit/phpunit": "~11.5.58 || ~12.5.50 || ~13.5.4"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Com\\Tecnick\\Pdf\\Page\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Nicola Asuni",
+                    "email": "info@tecnick.com",
+                    "role": "lead"
+                }
+            ],
+            "description": "PHP library containing PDF page formats and definitions",
+            "homepage": "https://tcpdf.org",
+            "keywords": [
+                "format",
+                "page",
+                "pdf",
+                "tc-lib-pdf-page"
+            ],
+            "support": {
+                "issues": "https://github.com/tecnickcom/tc-lib-pdf-page/issues",
+                "source": "https://github.com/tecnickcom/tc-lib-pdf-page"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/sponsors/tecnickcom",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-19T10:24:19+00:00",
+            "published-time": "2026-12-19T10:24:30+00:00"
+        },
+        {
+            "name": "tecnickcom/tc-lib-pdf-parser",
+            "version": "3.16.15",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tecnickcom/tc-lib-pdf-parser.git",
+                "reference": "ccd7aea190ea22c9e52e6dc75dfdc0b3861c1ddf"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tecnickcom/tc-lib-pdf-parser/zipball/ccd7aea190ea22c9e52e6dc75dfdc0b3861c1ddf",
+                "reference": "ccd7aea190ea22c9e52e6dc75dfdc0b3861c1ddf",
+                "shasum": ""
+            },
+            "require": {
+                "ext-pcre": "*",
+                "php": "^8.2",
+                "tecnickcom/tc-lib-pdf-filter": "~2.11.17"
+            },
+            "require-dev": {
+                "carthage-software/mago": "1.67.0",
+                "pdepend/pdepend": "~3.1.0",
+                "phpunit/phpunit": "~11.5.58 || ~12.5.50 || ~13.5.4"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Com\\Tecnick\\Pdf\\Parser\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Nicola Asuni",
+                    "email": "info@tecnick.com",
+                    "role": "lead"
+                }
+            ],
+            "description": "PHP library to parse PDF documents",
+            "homepage": "https://tcpdf.org",
+            "keywords": [
+                "document",
+                "parser",
+                "pdf",
+                "tc-lib-pdf-parser"
+            ],
+            "support": {
+                "issues": "https://github.com/tecnickcom/tc-lib-pdf-parser/issues",
+                "source": "https://github.com/tecnickcom/tc-lib-pdf-parser"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/sponsors/tecnickcom",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-19T10:24:01+00:00",
+            "published-time": "2026-12-19T10:24:12+00:00"
+        },
+        {
+            "name": "tecnickcom/tc-lib-pdf-sign",
+            "version": "2.0.18",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tecnickcom/tc-lib-pdf-sign.git",
+                "reference": "74d445d4413116a58670c90b8fea0a6dad532a8d"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tecnickcom/tc-lib-pdf-sign/zipball/74d445d4413116a58670c90b8fea0a6dad532a8d",
+                "reference": "74d445d4413116a58670c90b8fea0a6dad532a8d",
+                "shasum": ""
+            },
+            "require": {
+                "ext-hash": "*",
+                "ext-json": "*",
+                "ext-openssl": "*",
+                "ext-pcre": "*",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "carthage-software/mago": "1.67.0",
+                "pdepend/pdepend": "~3.1.0",
+                "phpunit/phpunit": "~11.5.58 || ~12.5.50 || ~13.5.4"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Com\\Tecnick\\Pdf\\Sign\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Nicola Asuni",
+                    "email": "info@tecnick.com",
+                    "role": "lead"
+                }
+            ],
+            "description": "PHP library to create and embed digital signatures (PKCS#7 / CAdES / PAdES) in PDF documents",
+            "homepage": "https://tcpdf.org",
+            "keywords": [
+                "cades",
+                "digital-signature",
+                "pades",
+                "pdf",
+                "pkcs7",
+                "sign",
+                "signature",
+                "tc-lib-pdf-sign",
+                "timestamp"
+            ],
+            "support": {
+                "issues": "https://github.com/tecnickcom/tc-lib-pdf-sign/issues",
+                "source": "https://github.com/tecnickcom/tc-lib-pdf-sign"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/sponsors/tecnickcom",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-19T10:19:47+00:00",
+            "published-time": "2026-12-19T10:19:57+00:00"
+        },
+        {
+            "name": "tecnickcom/tc-lib-unicode",
+            "version": "3.4.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tecnickcom/tc-lib-unicode.git",
+                "reference": "680b85b37d831873d8d054dcec777759151b3e1f"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tecnickcom/tc-lib-unicode/zipball/680b85b37d831873d8d054dcec777759151b3e1f",
+                "reference": "680b85b37d831873d8d054dcec777759151b3e1f",
+                "shasum": ""
+            },
+            "require": {
+                "ext-ctype": "*",
+                "ext-mbstring": "*",
+                "ext-pcre": "*",
+                "php": "^8.2",
+                "tecnickcom/tc-lib-unicode-data": "~3.1.10"
+            },
+            "require-dev": {
+                "carthage-software/mago": "1.67.0",
+                "pdepend/pdepend": "~3.1.0",
+                "phpunit/phpunit": "~11.5.58 || ~12.5.50 || ~13.5.4"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Com\\Tecnick\\Unicode\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Nicola Asuni",
+                    "email": "info@tecnick.com",
+                    "role": "lead"
+                }
+            ],
+            "description": "PHP library to process UTF-8 and Unicode text",
+            "homepage": "https://tcpdf.org",
+            "keywords": [
+                "font",
+                "pdf",
+                "tc-lib-unicode",
+                "unicode",
+                "utf-8"
+            ],
+            "support": {
+                "issues": "https://github.com/tecnickcom/tc-lib-unicode/issues",
+                "source": "https://github.com/tecnickcom/tc-lib-unicode"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/sponsors/tecnickcom",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-19T10:23:41+00:00",
+            "published-time": "2026-12-19T10:23:51+00:00"
+        },
+        {
+            "name": "tecnickcom/tc-lib-unicode-data",
+            "version": "3.1.10",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tecnickcom/tc-lib-unicode-data.git",
+                "reference": "9a660dde70475a8e3999d4dc30faf05084c2290e"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tecnickcom/tc-lib-unicode-data/zipball/9a660dde70475a8e3999d4dc30faf05084c2290e",
+                "reference": "9a660dde70475a8e3999d4dc30faf05084c2290e",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "carthage-software/mago": "1.67.0",
+                "pdepend/pdepend": "~3.1.0",
+                "phpunit/phpunit": "~11.5.58 || ~12.5.50 || ~13.5.4"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Com\\Tecnick\\Unicode\\Data\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Nicola Asuni",
+                    "email": "info@tecnick.com",
+                    "role": "lead"
+                }
+            ],
+            "description": "PHP library containing Unicode definitions",
+            "homepage": "https://tcpdf.org",
+            "keywords": [
+                "font",
+                "pdf",
+                "tc-lib-unicode-data",
+                "unicode",
+                "utf-8"
+            ],
+            "support": {
+                "issues": "https://github.com/tecnickcom/tc-lib-unicode-data/issues",
+                "source": "https://github.com/tecnickcom/tc-lib-unicode-data"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/sponsors/tecnickcom",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-19T10:20:04+00:00",
+            "published-time": "2026-12-19T10:20:15+00:00"
+        },
+        {
+            "name": "tecnickcom/tcpdf",
+            "version": "7.0.35",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tecnickcom/TCPDF.git",
+                "reference": "59b48d70c9b825d7f990aef59be84fdb27f3211c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tecnickcom/TCPDF/zipball/59b48d70c9b825d7f990aef59be84fdb27f3211c",
+                "reference": "59b48d70c9b825d7f990aef59be84fdb27f3211c",
+                "shasum": ""
+            },
+            "require": {
+                "ext-curl": "*",
+                "php": ">=8.2",
+                "tecnickcom/tc-lib-pdf": "~8.94.0"
+            },
+            "require-dev": {
+                "carthage-software/mago": "1.67.0",
+                "pdepend/pdepend": "~3.1.0",
+                "phpunit/phpunit": "~11.5.58 || ~12.5.50 || ~13.5.4"
             },
             "suggest": {
                 "ext-gd": "Enables additional image handling in some workflows.",
                 "ext-imagick": "Enables additional image format support when available.",
-                "ext-zlib": "Recommended for compressed streams and related features.",
-                "tecnickcom/tc-lib-pdf": "Modern replacement for TCPDF for new projects."
+                "ext-zlib": "Recommended for compressed streams and related features."
             },
             "type": "library",
             "autoload": {
                 "classmap": [
                     "config",
-                    "include",
-                    "tcpdf.php",
-                    "tcpdf_barcodes_1d.php",
-                    "tcpdf_barcodes_2d.php",
-                    "include/tcpdf_colors.php",
-                    "include/tcpdf_filters.php",
-                    "include/tcpdf_font_data.php",
-                    "include/tcpdf_fonts.php",
-                    "include/tcpdf_images.php",
-                    "include/tcpdf_static.php",
-                    "include/barcodes/datamatrix.php",
-                    "include/barcodes/pdf417.php",
-                    "include/barcodes/qrcode.php"
+                    "tcpdf.php"
                 ]
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -3701,7 +4804,7 @@
                     "role": "lead"
                 }
             ],
-            "description": "Deprecated legacy PDF engine for PHP. For new projects use tecnickcom/tc-lib-pdf.",
+            "description": "Deprecated legacy PDF engine for PHP. Use instead tecnickcom/tc-lib-pdf.",
             "homepage": "https://tcpdf.org",
             "keywords": [
                 "PDFD32000-2008",
@@ -3718,11 +4821,12 @@
             },
             "funding": [
                 {
-                    "url": "https://www.paypal.com/donate/?hosted_button_id=NZUEC5XS8MFBJ",
-                    "type": "paypal"
+                    "url": "https://github.com/sponsors/tecnickcom",
+                    "type": "github"
                 }
             ],
-            "time": "2026-04-21T17:00:18+00:00"
+            "time": "2026-12-22T11:45:14+00:00",
+            "published-time": "2026-12-22T11:47:58+00:00"
         },
         {
             "name": "wikimedia/less.php",
@@ -3801,21 +4905,21 @@
         },
         {
             "name": "wpoets/communication-handler",
-            "version": "1.0.7.2",
+            "version": "1.1.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WPoets/communication-handler.git",
-                "reference": "88da59c0598ba568366d9d1a6380053587667090"
+                "reference": "e7c41d8ed6768b8eab95b365bc25cd4e63d90489"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WPoets/communication-handler/zipball/88da59c0598ba568366d9d1a6380053587667090",
-                "reference": "88da59c0598ba568366d9d1a6380053587667090",
+                "url": "https://api.github.com/repos/WPoets/communication-handler/zipball/e7c41d8ed6768b8eab95b365bc25cd4e63d90489",
+                "reference": "e7c41d8ed6768b8eab95b365bc25cd4e63d90489",
                 "shasum": ""
             },
             "require": {
-                "aws/aws-sdk-php": "^3.324",
-                "composer/installers": "~1.0",
+                "aws/aws-sdk-php": "^3.371.4",
+                "composer/installers": "^1.0 || ^2.4",
                 "oomphinc/composer-installers-extender": "^2.0",
                 "php": ">=7.0",
                 "sendgrid/sendgrid": "^8.0"
@@ -3847,26 +4951,27 @@
             "support": {
                 "docs": "https://www.getawesomestudio.com/enterprise-tutorial/",
                 "issues": "https://github.com/WPoets/communication-handler/issues",
-                "source": "https://github.com/WPoets/communication-handler/tree/1.0.7.2"
+                "source": "https://github.com/WPoets/communication-handler/tree/1.1.3"
             },
-            "time": "2026-06-27T02:48:21+00:00"
+            "time": "2026-12-29T17:47:09+00:00",
+            "published-time": "2026-12-29T17:47:14+00:00"
         },
         {
             "name": "wpoets/curl-handler",
-            "version": "1.5.2",
+            "version": "1.5.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WPoets/curl-handler.git",
-                "reference": "9ce0b843d4a441dc1901f137f0e794076999e4cc"
+                "reference": "03df868644a9c9764703681a6d6a4c67152c6a2d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WPoets/curl-handler/zipball/9ce0b843d4a441dc1901f137f0e794076999e4cc",
-                "reference": "9ce0b843d4a441dc1901f137f0e794076999e4cc",
+                "url": "https://api.github.com/repos/WPoets/curl-handler/zipball/03df868644a9c9764703681a6d6a4c67152c6a2d",
+                "reference": "03df868644a9c9764703681a6d6a4c67152c6a2d",
                 "shasum": ""
             },
             "require": {
-                "composer/installers": "~1.0",
+                "composer/installers": "^2.4",
                 "oomphinc/composer-installers-extender": "^2.0",
                 "php": ">=7.4"
             },
@@ -3896,26 +5001,27 @@
             "support": {
                 "docs": "https://www.awxdocs.com/tutorials/",
                 "issues": "https://github.com/WPoets/curl-handler/issues",
-                "source": "https://github.com/WPoets/curl-handler/tree/1.5.2"
+                "source": "https://github.com/WPoets/curl-handler/tree/1.5.3"
             },
-            "time": "2026-07-02T10:13:09+00:00"
+            "time": "2026-12-17T09:13:17+00:00",
+            "published-time": "2026-12-17T09:28:03+00:00"
         },
         {
             "name": "wpoets/debug-handler",
-            "version": "1.2.5.2",
+            "version": "1.2.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WPoets/debug-handler.git",
-                "reference": "ec4104bf79d414a5333afa636195af68d31fb582"
+                "reference": "307de1abf3d3fdb9d8b4a79ac647333641e2056f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WPoets/debug-handler/zipball/ec4104bf79d414a5333afa636195af68d31fb582",
-                "reference": "ec4104bf79d414a5333afa636195af68d31fb582",
+                "url": "https://api.github.com/repos/WPoets/debug-handler/zipball/307de1abf3d3fdb9d8b4a79ac647333641e2056f",
+                "reference": "307de1abf3d3fdb9d8b4a79ac647333641e2056f",
                 "shasum": ""
             },
             "require": {
-                "composer/installers": "~1.0",
+                "composer/installers": "^2.4",
                 "oomphinc/composer-installers-extender": "^2.0",
                 "php": ">=7.0",
                 "php-debugbar/php-debugbar": "^1.19"
@@ -3946,26 +5052,27 @@
             "support": {
                 "docs": "https://www.getawesomestudio.com/enterprise-tutorial/",
                 "issues": "https://github.com/WPoets/debug-handler/issues",
-                "source": "https://github.com/WPoets/debug-handler/tree/1.2.5.2"
+                "source": "https://github.com/WPoets/debug-handler/tree/1.2.6"
             },
-            "time": "2026-06-27T02:46:12+00:00"
+            "time": "2026-12-17T09:13:29+00:00",
+            "published-time": "2026-12-17T09:43:06+00:00"
         },
         {
             "name": "wpoets/excel-handler",
-            "version": "1.0.4.2",
+            "version": "1.0.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WPoets/excel-handler.git",
-                "reference": "1fcd011ce3c4c9d667f5d1d3b5326f193a7d7f12"
+                "reference": "7079a0e77e6dfd2cdda8d82bb87a78e8e35fb3f0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WPoets/excel-handler/zipball/1fcd011ce3c4c9d667f5d1d3b5326f193a7d7f12",
-                "reference": "1fcd011ce3c4c9d667f5d1d3b5326f193a7d7f12",
+                "url": "https://api.github.com/repos/WPoets/excel-handler/zipball/7079a0e77e6dfd2cdda8d82bb87a78e8e35fb3f0",
+                "reference": "7079a0e77e6dfd2cdda8d82bb87a78e8e35fb3f0",
                 "shasum": ""
             },
             "require": {
-                "composer/installers": "~1.0",
+                "composer/installers": "^2.4",
                 "oomphinc/composer-installers-extender": "^2.0",
                 "php": ">=8.1",
                 "phpoffice/phpspreadsheet": "^2.1 || ^3.0 || ^5.0"
@@ -3996,26 +5103,27 @@
             "support": {
                 "docs": "https://www.getawesomestudio.com/enterprise-tutorial/",
                 "issues": "https://github.com/WPoets/excel-handler/issues",
-                "source": "https://github.com/WPoets/excel-handler/tree/1.0.4.2"
+                "source": "https://github.com/WPoets/excel-handler/tree/1.0.5"
             },
-            "time": "2026-07-02T10:13:54+00:00"
+            "time": "2026-12-17T09:13:51+00:00",
+            "published-time": "2026-12-17T09:29:20+00:00"
         },
         {
             "name": "wpoets/google-handler",
-            "version": "1.1.1.3",
+            "version": "1.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WPoets/google-handler.git",
-                "reference": "2921406ea2e559a272cb5cf404fed2277a3fc6ad"
+                "reference": "18f7baea79757615e9a90380d765b42f34f17db1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WPoets/google-handler/zipball/2921406ea2e559a272cb5cf404fed2277a3fc6ad",
-                "reference": "2921406ea2e559a272cb5cf404fed2277a3fc6ad",
+                "url": "https://api.github.com/repos/WPoets/google-handler/zipball/18f7baea79757615e9a90380d765b42f34f17db1",
+                "reference": "18f7baea79757615e9a90380d765b42f34f17db1",
                 "shasum": ""
             },
             "require": {
-                "composer/installers": "~1.0",
+                "composer/installers": "^2.4",
                 "google/apiclient": "^2.15",
                 "oomphinc/composer-installers-extender": "^2.0",
                 "php": ">=7.0"
@@ -4046,26 +5154,27 @@
             "support": {
                 "docs": "https://www.getawesomestudio.com/enterprise-tutorial/",
                 "issues": "https://github.com/WPoets/google-handler/issues",
-                "source": "https://github.com/WPoets/google-handler/tree/1.1.1.3"
+                "source": "https://github.com/WPoets/google-handler/tree/1.1.2"
             },
-            "time": "2026-06-27T02:43:58+00:00"
+            "time": "2026-12-17T09:20:54+00:00",
+            "published-time": "2026-12-17T09:56:18+00:00"
         },
         {
             "name": "wpoets/jwt-handler",
-            "version": "1.2.2",
+            "version": "1.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WPoets/jwt-handler.git",
-                "reference": "4deebca338901a7b26fb61e2ab5184975c385be9"
+                "reference": "b50c40906d592a166ec4db795ac08d93f85e9633"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WPoets/jwt-handler/zipball/4deebca338901a7b26fb61e2ab5184975c385be9",
-                "reference": "4deebca338901a7b26fb61e2ab5184975c385be9",
+                "url": "https://api.github.com/repos/WPoets/jwt-handler/zipball/b50c40906d592a166ec4db795ac08d93f85e9633",
+                "reference": "b50c40906d592a166ec4db795ac08d93f85e9633",
                 "shasum": ""
             },
             "require": {
-                "composer/installers": "~1.0",
+                "composer/installers": "^2.4",
                 "firebase/php-jwt": "7.0.0",
                 "php": ">=7.4"
             },
@@ -4095,29 +5204,30 @@
             "support": {
                 "docs": "https://www.getawesomestudio.com/enterprise-tutorial/",
                 "issues": "https://github.com/WPoets/jwt-handler/issues",
-                "source": "https://github.com/WPoets/jwt-handler/tree/1.2.2"
+                "source": "https://github.com/WPoets/jwt-handler/tree/1.2.3"
             },
-            "time": "2026-06-26T12:53:06+00:00"
+            "time": "2026-12-17T09:45:25+00:00",
+            "published-time": "2026-12-17T09:45:59+00:00"
         },
         {
             "name": "wpoets/pdf-handler",
-            "version": "1.0.3.3",
+            "version": "1.0.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WPoets/pdf-handler.git",
-                "reference": "1c9ce00739ea99224b0c4fffa90f836c567220bd"
+                "reference": "84c711bd5455f5f58cf7dd2b16ee67e65092e928"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WPoets/pdf-handler/zipball/1c9ce00739ea99224b0c4fffa90f836c567220bd",
-                "reference": "1c9ce00739ea99224b0c4fffa90f836c567220bd",
+                "url": "https://api.github.com/repos/WPoets/pdf-handler/zipball/84c711bd5455f5f58cf7dd2b16ee67e65092e928",
+                "reference": "84c711bd5455f5f58cf7dd2b16ee67e65092e928",
                 "shasum": ""
             },
             "require": {
-                "composer/installers": "~1.0",
+                "composer/installers": "^2.4",
                 "oomphinc/composer-installers-extender": "^2.0",
                 "php": ">=7.0",
-                "tecnickcom/tcpdf": "^6.6"
+                "tecnickcom/tcpdf": "^7.0"
             },
             "type": "awesome-handler",
             "extra": {
@@ -4145,9 +5255,10 @@
             "support": {
                 "docs": "https://www.getawesomestudio.com/enterprise-tutorial/",
                 "issues": "https://github.com/WPoets/pdf-handler/issues",
-                "source": "https://github.com/WPoets/pdf-handler/tree/1.0.3.3"
+                "source": "https://github.com/WPoets/pdf-handler/tree/1.0.5"
             },
-            "time": "2026-07-02T10:12:56+00:00"
+            "time": "2026-12-29T17:51:48+00:00",
+            "published-time": "2026-12-29T17:52:52+00:00"
         },
         {
             "name": "wpoets/simple-mysqli",
@@ -4251,12 +5362,12 @@
     "packages-dev": [],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
         "php": ">=8.0"
     },
-    "platform-dev": [],
-    "plugin-api-version": "2.2.0"
+    "platform-dev": {},
+    "plugin-api-version": "2.11.0"
 }

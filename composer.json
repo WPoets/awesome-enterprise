@@ -34,7 +34,7 @@
         "matthiasmullie/minify": "^1.3",
         "mobiledetect/mobiledetectlib": "^4.8",
         "wikimedia/less.php": "^4.2.1",
-        "wpoets/communication-handler": "1.0.7.2",
+        "wpoets/communication-handler": "1.1.3",
         "wpoets/curl-handler": "^1.0",
         "wpoets/debug-handler": ">=1.0",
         "wpoets/excel-handler": "^1.0",
