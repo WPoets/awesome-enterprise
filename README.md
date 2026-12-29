@@ -30,6 +30,12 @@ If you don't find your issue already listed, do [create an issue](https://github
 ### Changelog 
 
 
+##### 3.6.3
+
+* Security: Hardened database lookups. Updating is recommended for all sites
+* Changed: css and js URLs now answer 404 when the module does not exist or is not published
+* Fixed: hashids can store values that contain quotes
+
 ##### 3.6.2
 
 * Improved: Added support for hierarchical posts in app
